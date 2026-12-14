@@ -7,6 +7,7 @@ import CommandPalette from './components/CommandPalette.vue'
 
 import DashboardPage from './pages/DashboardPage.vue'
 import AccountsPage from './pages/AccountsPage.vue'
+import BridgePage from './pages/BridgePage.vue'
 import MessagesPage from './pages/MessagesPage.vue'
 import ContactsPage from './pages/ContactsPage.vue'
 import RiskPage from './pages/RiskPage.vue'
@@ -21,6 +22,7 @@ import { state } from './lib/store'
 const pages = {
   '/': DashboardPage,
   '/accounts': AccountsPage,
+  '/bridge': BridgePage,
   '/messages': MessagesPage,
   '/contacts': ContactsPage,
   '/risk': RiskPage,

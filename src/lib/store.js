@@ -15,7 +15,7 @@ export const state = reactive({
   theme: preferredTheme(),
   ready: false,
   stream: 'connecting',
-  version: '0.0.1-beta',
+  version: '0.0.2-beta',
   account: null,
   accounts: [],
   overview: {
@@ -129,7 +129,7 @@ export function pushActivity(item) {
 export async function bootstrap() {
   const [data, logs] = await Promise.all([api.get('/api/bootstrap'), api.get('/api/logs')])
   setConsoleToken(data.consoleToken)
-  state.version = data.version || '0.0.1-beta'
+  state.version = data.version || '0.0.2-beta'
   setSnapshot(data)
   state.activity = data.activity || []
   state.logs = Array.isArray(logs) ? logs : []

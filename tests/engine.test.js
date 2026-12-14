@@ -19,7 +19,7 @@ after(() => {
 })
 
 test('版本与快照结构正确', () => {
-  assert.equal(VERSION, '0.0.1-beta')
+  assert.equal(VERSION, '0.0.2-beta')
   const snap = engine.snapshot()
   assert.equal(snap.account.status, 'online')
   assert.equal(typeof snap.overview.uptimeSeconds, 'number')

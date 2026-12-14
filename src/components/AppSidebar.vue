@@ -2,7 +2,7 @@
 import { computed, markRaw } from 'vue'
 import {
   LayoutDashboard, Users, MessageSquare, Contact, ShieldCheck, Activity,
-  Terminal, ScrollText, Settings, ChevronRight, Sun, Moon, Command
+  Terminal, ScrollText, Settings, ChevronRight, Sun, Moon, Command, Waypoints
 } from 'lucide-vue-next'
 import BrandMark from './BrandMark.vue'
 import Avatar from './Avatar.vue'
@@ -12,6 +12,7 @@ import { state, toggleTheme } from '../lib/store'
 const icons = markRaw({
   '/': LayoutDashboard,
   '/accounts': Users,
+  '/bridge': Waypoints,
   '/messages': MessageSquare,
   '/contacts': Contact,
   '/risk': ShieldCheck,

@@ -56,7 +56,7 @@ test('bootstrap 返回版本与写操作令牌', async () => {
   const res = await fetch(`${BASE}/api/bootstrap`)
   assert.equal(res.status, 200)
   const data = await res.json()
-  assert.equal(data.version, '0.0.1-beta')
+  assert.equal(data.version, '0.0.2-beta')
   assert.equal(data.consoleToken, CONSOLE_TOKEN)
   assert.equal(data.account.status, 'online')
 })
@@ -96,7 +96,7 @@ test('OneBot HTTP 鉴权与版本动作', async () => {
   })
   const payload = await res.json()
   assert.equal(payload.retcode, 0)
-  assert.equal(payload.data.app_version, '0.0.1-beta')
+  assert.equal(payload.data.app_version, '0.0.2-beta')
   assert.equal(payload.echo, 'http-1')
 })
 

@@ -3,6 +3,7 @@ import { ref, computed } from 'vue'
 export const routes = [
   { path: '/', label: '概览', group: '监控' },
   { path: '/accounts', label: '账号', group: '监控' },
+  { path: '/bridge', label: '协议接入', group: '协议' },
   { path: '/messages', label: '消息', group: '运营' },
   { path: '/contacts', label: '联系人与群', group: '运营' },
   { path: '/risk', label: '风险防护', group: '安全' },

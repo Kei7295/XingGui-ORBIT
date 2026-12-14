@@ -4,7 +4,7 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 import QRCode from 'qrcode'
 
-export const VERSION = '0.0.1-beta'
+export const VERSION = '0.0.2-beta'
 
 const DATA_DIR = process.env.ORBIT_DATA_DIR
   ? path.resolve(process.env.ORBIT_DATA_DIR)
