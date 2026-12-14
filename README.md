@@ -10,7 +10,7 @@
 
 [![License](https://img.shields.io/badge/license-AGPL--3.0-6b5cff.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.0.1--beta-8b5cf6.svg)](package.json)
-[![Node](https://img.shields.io/badge/node-%3E%3D%2020-3c873a.svg)](package.json)
+[![Node](https://img.shields.io/badge/node-%3E%3D%2022.12-3c873a.svg)](package.json)
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883.svg)](src/)
 [![OneBot](https://img.shields.io/badge/OneBot-11-5b8cff.svg)](server/)
 [![PRs](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](#贡献)
@@ -75,7 +75,7 @@
 
 ## 快速开始
 
-**环境**：Node.js ≥ 20，推荐 Node 24。
+**环境**：Node.js ≥ 22.12，推荐 Node 24。
 
 ```bash
 git clone https://github.com/Kei7295/XingGui-ORBIT.git
